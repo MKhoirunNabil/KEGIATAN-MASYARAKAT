@@ -144,6 +144,17 @@ main {
   margin: 0 0 28px;
 }
 
+.video-figure {
+  margin: 0 0 24px;
+}
+
+.opening-video {
+  width: 100%;
+  border-radius: 10px;
+  background-color: #000;
+  display: block;
+}
+
 .hero-figure {
   margin: 0;
 }
@@ -178,22 +189,26 @@ figcaption {
 
 .inline-figure {
   margin: 36px 0;
+  text-align: center;
 }
 
 .inline-figure img {
+  display: block;
   width: 100%;
-  max-width: 560px;
-  height: clamp(200px, 40vw, 340px);
+  max-width: 660px;
+  aspect-ratio: 16 / 9;
   object-fit: cover;
-  border-radius: 10px;
+  object-position: center 30%;
   margin: 0 auto;
+  border-radius: 10px;
 }
 
 .inline-figure figcaption {
-  max-width: 560px;
-  margin-left: auto;
-  margin-right: auto;
+  max-width: 660px;
+  margin: 10px auto 0;
+  font-size: 14px;
   font-style: italic;
+  line-height: 1.5;
 }
 
 /* ============ Closing ============ */
