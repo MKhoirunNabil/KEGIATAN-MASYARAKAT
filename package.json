@@ -1,0 +1,13 @@
+{
+  "name": "kegiatan-masyarakat-rusunawa-kedungwuni",
+  "version": "1.0.0",
+  "description": "Jalan Sehat dan Lomba 17-an - Rusunawa Kedungwuni",
+  "private": true,
+  "scripts": {
+    "build": "echo 'Static HTML site - no build required'",
+    "lint": "echo 'No linter configured'"
+  },
+  "dependencies": {
+    "@vercel/speed-insights": "^1.0.12"
+  }
+}
